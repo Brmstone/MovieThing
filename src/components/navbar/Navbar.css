@@ -1,0 +1,39 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    border-bottom: 2px solid rgb(57, 14, 14);
+}
+
+.navbar > h1{
+    font-size: 30px;
+    cursor:pointer;
+}
+
+.navbar h1:hover {
+    transform:scale(1.08);
+    transition: all 0.2s ease-in-out;
+}
+
+.navbar_links {
+    display: flex;
+    align-items: center;
+}
+
+.navbar_links a {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(17, 17, 17);
+    text-decoration: none;
+}
+
+.navbar_images {
+    width: 25px;
+    height: 25px;
+    margin: 7px;
+}
