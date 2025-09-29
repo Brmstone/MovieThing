@@ -1,12 +1,12 @@
-# React + Vite
+# MOVIETHING
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MovieThing is an app that lets you browse through 20 most popular movies right now within TheMovieDataBase's database and see relevent details about them such as their average grade, their main poster and a synopsis. 
+To see more movies, use the searchbar and input the name of the movie you want to see.
+To classify the movies by their average grade, click on one of the 3 buttons underneath the header (Peak = 8+, Average = 5+ and All).
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# How to run :
+The app runs via Vite and React so you need to enter the following lines:
+```sh
+npm i
+npm run dev
+```
